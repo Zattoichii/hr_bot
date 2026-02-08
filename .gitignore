@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual env
+venv/
+.env
+
+# Playwright
+ms-playwright/
+
+# Runtime data
+seen_by_user.json
+keywords_by_user.json
+user_state.json
+vacancy_cache.json
